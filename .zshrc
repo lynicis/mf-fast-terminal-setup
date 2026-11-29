@@ -185,6 +185,10 @@ _source_zsh_plugin() {
 # Autosuggestions (must be loaded before syntax highlighting)
 _source_zsh_plugin zsh-autosuggestions
 
+# Shift-select: opt/cmd+shift+arrows select by word on the command line
+[[ -f "$HOME/.zsh/plugins/zsh-shift-select/zsh-shift-select.plugin.zsh" ]] &&
+  source "$HOME/.zsh/plugins/zsh-shift-select/zsh-shift-select.plugin.zsh"
+
 # ==============================================================================
 # 4. Prompt Theme (Starship)
 # ==============================================================================
