@@ -3,7 +3,7 @@
 # Managed by terminal-setup/sync.sh — edit here, not in Application Support.
 # ==============================================================================
 
-theme = noir-cream
+theme = ferrite
 shell-integration = zsh
 language = en
 
@@ -20,5 +20,7 @@ clipboard-write = allow
 # `none` for exactly this reason. Use Cmd+C (or tmux Prefix+y) to copy.
 copy-on-select = false
 
-font-family = Hack Nerd Font Mono
+font-family = "OpenMono Nerd"
+font-family = "Hack Nerd Font Mono"
+font-style = "Bold"
 font-size = 15

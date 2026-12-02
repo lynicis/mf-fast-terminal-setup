@@ -14,3 +14,6 @@
 
 # User local binaries
 [[ -d "$HOME/.local/bin" ]] && export PATH="$HOME/.local/bin:$PATH"
+
+# Added by jcode installer
+export PATH="/Users/lynicis/.local/bin:$PATH"

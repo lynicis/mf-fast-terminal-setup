@@ -189,6 +189,20 @@ _source_zsh_plugin zsh-autosuggestions
 [[ -f "$HOME/.zsh/plugins/zsh-shift-select/zsh-shift-select.plugin.zsh" ]] &&
   source "$HOME/.zsh/plugins/zsh-shift-select/zsh-shift-select.plugin.zsh"
 
+# Ctrl/Cmd+Shift+C copies the active shift-select region to the system clipboard
+if (( $+functions[shift-select::select-and-invoke] )); then
+  shift-select::copy-region() {
+    (( REGION_ACTIVE )) || return
+    local -i start=$MARK end=$CURSOR
+    (( start > end )) && { start=$CURSOR; end=$MARK }
+    print -rn -- "${BUFFER[start+1,end]}" | pbcopy
+    zle deactivate-region -w
+    zle -K main
+  }
+  zle -N shift-select::copy-region
+  bindkey -M shift-select '^[[99;6u' shift-select::copy-region
+fi
+
 # ==============================================================================
 # 4. Prompt Theme (Starship)
 # ==============================================================================
@@ -233,3 +247,11 @@ _source_zsh_plugin zsh-syntax-highlighting
 
 unset -f _prepend_existing_dirs _cache_completion _source_zsh_plugin 2>/dev/null
 unset _comp_cache
+
+# Added by jcode installer
+export PATH="/Users/lynicis/.local/bin:$PATH"
+
+
+# >>> ferrite >>>
+[[ -f "$HOME/.config/ferrite/fzf.sh" ]] && source "$HOME/.config/ferrite/fzf.sh"
+# <<< ferrite <<<

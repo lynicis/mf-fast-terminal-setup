@@ -65,11 +65,11 @@ terminal-setup/
 ├── .telemetry_optout       # Global telemetry & analytics opt-out env vars
 ├── .tmux.conf              # Ctrl-a prefix, 100k scrollback, RGB truecolor, cross-platform clipboard
 ├── .config/
-│   ├── starship.toml       # Starship prompt (Half-Life color palette)
+│   ├── starship.toml       # Starship prompt (Ferrite palette)
 │   └── ghostty/
-│       ├── config.ghostty  # Ghostty config (copy-on-select = false, Hack Nerd Font Mono)
+│       ├── config.ghostty  # Ghostty config (copy-on-select = false, OpenMono Nerd)
 │       └── themes/
-│           └── noir-cream  # Warm dark Ghostty theme (cyucelen/noir-cream)
+│           └── ferrite     # Neutral grey-on-black Ghostty theme (lynicis/ferrite)
 ├── install.sh              # Cross-platform installer (macOS & Linux + --no-gui)
 └── sync.sh                 # Symlink installer (install) and $HOME syncer (update)
 ```
@@ -91,4 +91,4 @@ If you edit a symlinked or copied file in `$HOME` directly and want to pull it b
 
 ## Credits
 
-- Ghostty `noir-creme` theme by [cyucelen/noir-creme](https://github.com/cyucelen/noir-creme).
+- Ghostty and Starship `ferrite` theme by [lynicis/ferrite](https://github.com/lynicis/ferrite), generated from a single `palette.json`.

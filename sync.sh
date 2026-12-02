@@ -19,7 +19,7 @@ CONFIG_FILES=(
   "${REPO_DIR}/.telemetry_optout"                 "${HOME}/.telemetry_optout"
   "${REPO_DIR}/.tmux.conf"                        "${HOME}/.tmux.conf"
   "${REPO_DIR}/.config/starship.toml"             "${XDG_CONFIG_HOME}/starship.toml"
-  "${REPO_DIR}/.config/ghostty/themes/noir-cream" "${XDG_CONFIG_HOME}/ghostty/themes/noir-cream"
+  "${REPO_DIR}/.config/ghostty/themes/ferrite"    "${XDG_CONFIG_HOME}/ghostty/themes/ferrite"
   "${REPO_DIR}/.config/ghostty/config.ghostty"    "${GHOSTTY_CONFIG_DEST}"
 )
 
