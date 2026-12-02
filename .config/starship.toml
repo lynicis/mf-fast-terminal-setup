@@ -74,6 +74,3 @@ format = "performing a [$state( $progress_current/$progress_total)]($style) "
 [character]
 success_symbol = "[λ](prompt) "
 error_symbol = "[λ](bold error) "
-
-[direnv]
-disabled = false
